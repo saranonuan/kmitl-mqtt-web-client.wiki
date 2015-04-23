@@ -27,7 +27,7 @@
 
 
 ### Test Code
-`
+    
     #include <SPI.h>
     #include <Ethernet.h>
     
@@ -84,4 +84,8 @@
         while(true);
       }
     }
-`
+
+### ถ้าเชื่อมต่อได้ ผลลัพธ์ต้องในลักษณะเป็น Response จาก google.com
+![](https://raw.githubusercontent.com/saranonuan/kmitl-mqtt-web-client/master/assets/wiki/06.png)
+### ถ้าเชื่อมต่ออินเตอร์เน็ตไม่ได้ ผลลัพธ์ต้องในลักษณะเป็น Response จาก portal.it.kmitl.ac.th
+![](https://raw.githubusercontent.com/saranonuan/kmitl-mqtt-web-client/master/assets/wiki/07.png)
